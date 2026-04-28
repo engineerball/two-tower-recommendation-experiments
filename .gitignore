@@ -1,0 +1,27 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info/
+
+# Virtual environments
+.venv/
+
+# Secrets / local config
+local_env
+
+# OS
+.DS_Store
+
+# Data (downloaded at runtime)
+data/raw/
+data/processed/
+
+# Experiment outputs (large artifacts)
+output/experiments/
+output/reports/
+
+# Jupyter
+.ipynb_checkpoints/
